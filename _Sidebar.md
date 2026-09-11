@@ -1,0 +1,15 @@
+## Shell-In-Java
+
+- [Home](Home)
+- [Features](Home#features)
+- [Requirements](Home#requirements)
+- [Run the JAR](Home#run-the-jar)
+- [Build From Source](Home#build-from-source)
+- [Available Commands](Home#available-commands)
+- [External Commands](Home#external-commands)
+- [Redirection](Home#redirection)
+- [Quoting and Escaping](Home#quoting-and-escaping)
+- [Autocomplete](Home#autocomplete)
+- [Project Structure](Home#project-structure)
+- [Repository](https://github.com/moksh033/Shell-In-Java)
+- [Releases](https://github.com/moksh033/Shell-In-Java/releases)
